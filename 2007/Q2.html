@@ -65,10 +65,9 @@
       <p>で表される点の集合による曲線である。これは極座標で表せば、 </p>
       <p>$$r=e^{\frac{\theta}{\pi}}$$</p>
       <p>となり、これがnが正の無限大に近づいた時の曲線を表す極方程式となる。 </p>
-      <p>また、求める面積は$\ 0\leq \theta\leq \pi \ $のときのこの曲線(と$\ \theta \ $が0と$\ \pi\ $の点を結んだ直線)に囲まれた部分の面積である。それは次のように表される。 </p>
-      <p>$$\lim\limits_{n\rightarrow \infty}s_n=\frac{1}{2}\int_{0}^{\pi}\left\{e^{\frac{\theta}{\pi}}\right\}^2\ d\theta $$ </p>
-      <p>$$=\frac{1}{2}\left[\frac{\pi}{2}e^{\frac{2\theta}{\pi}} \right]_{0}^{\pi}$$</p>
-      <p>$$=$$</p>
+      <p>また、求める面積は$\ 0\leq \theta\leq \pi \ $のときのこの曲線(と$\ \theta \ $が0と$\ \pi\ $の点を結んだ直線)に囲まれた部分の曲線の長さである。それは次のように表される。 </p>
+      <p>$$\lim\limits_{n\rightarrow \infty}s_n=\int_{0}^{\pi}\sqrt{r^2+\left(\frac{dr}{d\theta}\right)^2}\ d\theta $$ </p>
+      <p>$$=\int_{0}^{\pi}\sqrt{e^{\frac{2\theta}{\pi}}+\frac{1}{\pi^2}e^{\frac{2\theta}{\pi}}\right)^2}\ d\theta $$</p>
     </div>
 
 
